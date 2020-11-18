@@ -20,6 +20,7 @@
     a. **Access Velas Wallet**
     
    -   Access [web wallet](https://wallet.velas.com/) or [desktop wallet](https://www.velas.com/wallets-desktop.html#desktop-wallet) using our **PIN/Password** to access.
+
 ![](https://github.com/dexempower/Velas/blob/main/Access%20Wallet.png?raw=true)
 
 b. **Choose Staking Menu.**
@@ -34,7 +35,8 @@ c. **Choose Delegate Menu.**
 
 ![](https://github.com/dexempower/Velas/blob/main/Delegate%20Menu.png?raw=true)
 
- ``d. **Choose One Active Pool**
+d. **Choose One Active Pool**
+
 -  Choose a **¨Pool¨**  by using the right-side button, , then pick a green one.
 
 **WORK IN PROGRESS**
