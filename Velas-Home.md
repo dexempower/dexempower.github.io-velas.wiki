@@ -37,28 +37,31 @@ WORK IN PROGRESS
   
  -  ****HOW TO JOIN A POOL AND DELEGATE STAKE****
   
-    a. **Access Velas Wallet**
+a. **Access Velas Wallet**
     
    -   Access [web wallet](https://wallet.velas.com/) or [desktop wallet](https://www.velas.com/wallets-desktop.html#desktop-wallet) using our **PIN/Password** to access.
 ![](https://github.com/dexempower/Velas/blob/main/Access%20Wallet.png?raw=true)
 
 
     
-    b. **Choose Staking Menu**.
+b. **Choose Staking Menu**.
     
  - After signing in, move to the left menu and hit on  **¨Staking¨**
 
 ![](https://github.com/dexempower/Velas/blob/main/Delegate%20Staking.png?raw=true)
 
-``c. **Choose Delegate**.
+c. **Choose Delegate**.
 
  - Choose **¨Delegate¨**, all pools which currently available at that time will be shown.
 
 ![](https://github.com/dexempower/Velas/blob/main/Delegate%20Menu.png?raw=true)
 
- ``d. **Choose One Active Pool**
+d. **Choose One Active Pool**
 -  Choose a **¨Pool¨**  by using the right-side button, , then pick a green one.
 
-**WORK IN PROGRESS**
+![](https://github.com/dexempower/Velas/blob/main/Active%20pools.png?raw=true)
+
+-  Avoid red and orange pools.
+
 
 </details>
