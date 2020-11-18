@@ -1,1 +1,0 @@
-Delegate Staking Guide
