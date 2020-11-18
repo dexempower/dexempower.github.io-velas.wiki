@@ -63,5 +63,9 @@ d. **Choose One Active Pool**
 
 -  Avoid red and orange pools.
 
+![](https://github.com/dexempower/Velas/blob/main/OrangeRedPools.png?raw=true)
+
+d. **Choose Quantity**
+
 
 </details>
