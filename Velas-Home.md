@@ -1,7 +1,21 @@
-### Welcome to the Velas wiki
-## Velas Guides
+# Welcome to Velas Blockchain Wiki
+![](https://github.com/dexempower/Velas/blob/main/Velas%20Logo%201mdpi.png?raw=true)
+## Velas Guides 
+### DESKTOP & WEB GUIDES :open_file_folder:
 <details>
-<summary>Staking Guide</summary>
+<summary>:pencil2: Wallet Creation</summary>
+<br>
+WORK IN PROGRESS
+</details>
+
+<details>
+<summary>:floppy_disk: Wallet Restoration</summary>
+<br>
+WORK IN PROGRESS
+</details>
+
+<details>
+<summary>:moneybag: Staking Guide</summary>
 <br>
 
 # GUIDE TO DELEGATE STAKE IN VELAS WALLET
